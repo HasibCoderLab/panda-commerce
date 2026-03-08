@@ -1,0 +1,263 @@
+/* --- Basic Reset & Typography --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Navigation --- */
+.navbar {
+    padding: 20px 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.menu-icon img {
+    height: 24px;
+    cursor: pointer;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background-color: #FEEAE9;
+    border-radius: 20px;
+    padding: 60px;
+    margin-bottom: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #6c757d;
+    margin-bottom: 25px;
+}
+
+.price {
+    color: #ff3366;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.buy-btn {
+    background-color: #ff3d8a;
+    color: white;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background-color: #e6367a;
+}
+
+.hero-img {
+    flex: 1;
+    text-align: right;
+}
+
+.hero-img img {
+    width: 100%;
+    max-width: 450px;
+}
+
+/* --- Categories --- */
+.section-title {
+    margin: 40px 0 30px;
+    font-size: 1.8rem;
+}
+
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cat-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+    border-radius: 12px;
+    color: white;
+}
+
+.cat-card h2 {
+    font-size: 1.5rem;
+}
+
+.cat-card img {
+    width: 60px;
+}
+
+.watch { background-color: #f7a637; }
+.bag { background-color: #ff3366; }
+.shoes { background-color: #6a4bf7; }
+
+/* --- Product Cards (Shoes & Bags) --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.product-card {
+    border: none;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+    font-size: 1.2rem;
+}
+
+.product-card p {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.buy-now-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* --- Newsletter --- */
+.newsletter {
+    background-color: #fff5f5;
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 20px;
+    margin: 60px auto;
+    max-width: 800px;
+}
+
+.newsletter h2 {
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+.email-box {
+    display: flex;
+    max-width: 500px;
+    margin: 30px auto 0;
+    background: #fff;
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.email-box input {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    outline: none;
+}
+
+.send-btn {
+    background-color: #ff3366;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* --- Responsive Design --- */
+
+/* Tablet (Max 992px) */
+@media (max-width: 992px) {
+    .hero-text h1 { font-size: 2.2rem; }
+    .category-list, .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile (Max 768px) */
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    
+    .hero-img img { max-width: 300px; }
+    
+    .category-list, .product-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .newsletter {
+        width: 95%;
+    }
+}
+
+/* Small Mobile (Max 480px) */
+@media (max-width: 480px) {
+    .email-box {
+        flex-direction: column;
+        background: transparent;
+        box-shadow: none;
+    }
+    .email-box input {
+        background: #fff;
+        margin-bottom: 10px;
+        border-radius: 6px;
+    }
+}
